@@ -1,0 +1,10 @@
+{
+    "id": "com.noah.great-society",
+    "name": "Great Society Subway",
+    "description": "A vanilla plus mod that adds a generic GSM train",
+    "version": "1.0.0",
+    "author": {
+        "name": "Noahhhhhhh"
+    },
+    "main": "index.js"
+}
